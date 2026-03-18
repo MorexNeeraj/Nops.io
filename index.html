@@ -1,0 +1,2043 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<style>
+
+
+body {
+    padding: 0px;
+    margin: 0px;
+}
+
+.hedear-top-main {
+    width: 100%;
+    background: #F2F7FA;
+}
+
+
+.header-top {
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+h1 {
+    margin: 0;
+}
+
+
+.headt-btn {
+    display: flex;
+    gap: 15px;
+    padding-left: 50px;
+}
+
+span.strip {
+
+
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--Primary-Blue-500, #0071EA);
+    color: var(--White, #fff);
+    margin-right: 5px;
+    font-family: Poppins;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.header-top a {
+    color: var(--Primary-Blue-500, #0071E9);
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+}
+
+p.strip-main {
+    color: var(--White, #000000);
+    font-family: Poppins;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin: 0px !important;
+}
+
+
+
+.header-main {
+    width: 100%;
+    background: white;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.header {
+    max-width: 1280px;
+    margin: auto;
+    display: flex;
+    gap: 200px;
+}
+
+.menu-li a {
+    text-decoration: none;
+    padding-top: 15px;
+}
+
+section.second-section-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(
+351deg, black, transparent);
+}
+
+a.hed-text-decore {
+
+
+
+    background: linear-gradient(89deg, #6A56FF 3.03%, #004EEA 40.36%, #11DDF2 61.88%, #FFD08D 89.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.menu-li {
+    display: flex;
+    gap: 50px;
+}
+
+
+.hed-logo img {
+    width: 155px;
+    max-width: 100%;
+}
+
+button.login-btn {
+
+
+    background-color: #CED6DD00;
+    font-family: "Poppins", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: none;
+    font-style: normal;
+    text-decoration: none;
+    fill: #1C2B39;
+    color: #1C2B39;
+    transition-duration: 1s;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #CED6DD;
+    border-radius: 6px 6px 6px 6px;
+    padding: 14px 22px 14px 22px;
+}
+
+
+button.book {
+
+
+    background-color: #0071EA;
+    font-family: "Poppins", Sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: none;
+    font-style: normal;
+    text-decoration: none;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+    transition-duration: 1s;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0061CC;
+    border-radius: 6px 6px 6px 6px;
+    padding: 14px 22px 14px 22px;
+}
+
+.menu-li a {
+
+
+font-weight: 600;
+    font-family: "Poppins", Sans-serif;
+    font-size: 16px;
+    color: #000000;
+}
+
+
+
+
+
+.second-section {
+    max-width: 1280px;
+    margin: auto;
+    padding: 80px 0px;
+    text-align: center;
+}
+
+.second-section h1 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 54px;
+    color: #FFFFFF;
+}
+
+
+.second-section p {
+    text-align: center;
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #FFFFFFBF;
+}
+
+
+.second-section-icons-main {
+    display: flex;
+    gap: 50px;
+    border: 1px solid #777;
+    border-radius: 10px;
+    padding-left: 15px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+
+.icon-div-main {
+    border-left: 1px solid #777;
+    padding-left: 46px;
+}
+
+.icon-div-mainws {
+    padding-left: 30px;
+}
+
+
+
+
+
+
+button.eeddde {
+
+
+    font-family: "Poppins", Sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: none;
+    font-style: normal;
+    text-decoration: none;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+    /* background-color: transparent; */
+    background-image: linear-gradient(130deg, #0052E9 65%, #039FFF 98%);
+    transition-duration: 1s;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0061CC;
+    border-radius: 6px 6px 6px 6px;
+    padding: 16px 30px 16px 30px;
+}
+
+
+button.eeddde:hover {
+
+  
+    fill: #FFFFFF;
+    color: #FFFFFF;
+    background-color: transparent;
+    background-image: linear-gradient(130deg, #0052E9 65%, #039FFF 98%);
+    transition-duration: 2s;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0061CC;
+    border-radius: 6px 6px 6px 6px;
+    padding: 20px 35px 20px 35px;
+}
+
+
+.second-section-btn {
+    padding-top: 40px;
+}
+
+
+
+
+
+h1 {
+    background: linear-gradient(89deg, #6A56FF 3.03%, #004EEA 40.36%, #11DDF2 61.88%, #FFD08D 89.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.feedback img {
+    height: 30px;
+    margin-top: 14px;
+}
+
+.feedback {
+    display: flex;
+    align-items: center;
+    padding-left: 36%;
+    padding-top: 30px;
+}
+
+.star-icon {
+    display: flex;
+}
+
+
+
+
+.img-logo-cc img {
+
+
+    filter: invert(1);
+    opacity: 0.6;
+}
+
+
+.img-logo-cc img {
+    height: 38px;
+}
+
+.img-logo-cc {
+    display: flex;
+}
+
+p.paragarafafa {
+    padding-top: 90px;
+}
+
+
+.challange {
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+
+
+.challange-boxes {
+    display: flex;
+    gap: 15px;
+}
+
+.challange-box {
+    background-color: #060A26;
+    padding-bottom: 80px;
+    padding-top: 80px;
+    padding-left: 40px;
+    padding-right: 40px;
+    border-radius: 15px;
+}
+
+
+.challange-box h2 {
+    color: white;
+}
+
+
+.challange-box p {
+    color: white;
+}
+
+
+
+
+
+.challange-box:hover {
+  
+
+  
+   
+}
+
+section.challange-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(
+194deg, black, transparent);
+}
+
+.challange-box:hover:before {
+
+
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 16px;
+    padding: 2px;
+    background: linear-gradient(246deg, #FFD08D 4.77%, #11DDF2 35.52%, #005EEA 66.27%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: -1;
+
+
+
+
+    
+
+}
+
+.challange h1 {
+    padding-bottom: 40px;
+    padding-top: 40px;
+}
+
+.dfghj {
+    display: flex;
+    gap: 15px;
+}
+
+.cloud-sec {
+    display: flex;
+    gap: 15px;
+}
+
+.werty h3 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 28px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 38px;
+    color: white;
+    text-align: left;
+}
+
+.werty p {
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #FFFFFFB3;
+    text-align: left;
+}
+.dfghj img {
+    padding-top: 0px;
+    height: 80px;
+}
+
+.chalng-text {
+    padding-top: 100px;
+}
+
+.challange h1 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 48px;
+    color: #FFFFFF;
+}
+
+.chalng-text h1 {
+
+ font-family: "Poppins", Sans-serif;
+    font-size: 40px;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 48px;
+    color: #FFFFFF;
+
+
+}
+
+.headt-btn {
+    display: flex;
+    gap: 15px;
+    padding-left: 90px;
+}
+
+.menu-li {
+    display: flex;
+    gap: 50px;
+    margin-left: -40px;
+}
+
+
+section.fineops-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(
+346deg, black, transparent);
+padding-bottom: 30px;
+padding-top: 30px;
+}
+
+
+.fineops {
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+
+*{
+    margin: 0px;
+}
+
+.fineops-card {
+    display: flex;
+    padding-bottom: 50px;
+    padding-top: 40px;
+    gap: 30px;
+}
+
+video.nops-vedios {
+    height: 330px;
+}
+
+
+
+.fineops h2 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 54px;
+    color: #FFFFFF;
+    background: linear-gradient(89deg, #6A56FF 3.03%, #004EEA 40.36%, #11DDF2 61.88%, #FFD08D 89.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.fin-img h3 {
+
+font-family: "Poppins", Sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 42px;
+    color: #FFFFFF;
+    text-align: left;
+}
+
+
+.fin-img p {
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #FFFFFFB3;
+    transition: color 0.3s;
+    text-align: left;
+    padding-top: 15px;
+}
+
+p.fin-text img {
+    width: 50px;
+}
+
+
+p.fin-text {
+    display: flex;
+}
+
+
+
+p.fin-text img {
+    width: 25px;
+    height: 25px;
+    padding: 0px 5px 0px 0px;
+}
+
+img.asdfg {
+    padding-right: 570px;
+}
+
+
+
+.fiv-video video {
+    width: 414px !important;
+    /* height: 400px; */
+}
+
+
+.fiv-video img {
+    width: 500px;
+}
+
+.fin-img {
+    width: 60% !important;
+    text-align: left;
+}
+
+.fiv-video {
+    width: 40% !important;
+}
+
+
+
+.fiv-video video {
+    width: 500px !important;
+    /* height: 400px; */
+}
+
+
+
+
+.feedback img {
+    height: 30px;
+    margin-top: -25px;
+}
+
+.second-section p {
+    text-align: center;
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #FFFFFFBF;
+    padding-bottom: 40px;
+    padding-top: 12px;
+}
+
+.challange-box h2 {
+    color: white;
+    font-family: "Poppins", Sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+.challange-box p {
+    color: white;
+    font-family: "Arial", Sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 26px;
+    color: #FFFFFFB3;
+    padding-top: 5px;
+}
+
+.cloud-sec {
+    display: flex;
+    gap: 15px;
+    padding-bottom: 20px;
+    padding-top: 40px;
+}
+
+.dfghj {
+    padding-top: 30px;
+}
+
+
+
+
+
+
+
+section.matt-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(
+-533deg, black, transparent);
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+.matt {
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+
+.matt-morgan {
+    display: flex;
+    padding: 0px 0px 20px 50px;
+}
+
+.matt-morgan img {
+    height: 100px;
+}
+
+.matt h2 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 54px;
+    color: #FFFFFF;
+    background: linear-gradient(89deg, #6A56FF 3.03%, #004EEA 40.36%, #11DDF2 61.88%, #FFD08D 89.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+
+.matt-box {
+    border: 1px solid wheat;
+    border-radius: 12px;
+}
+
+.matt-text p {
+    color: #fff;
+    font-family: Poppins;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 130%;
+    margin-bottom: 30px;
+    text-align: left;
+    padding: 50px 50px 0px 50px;
+}
+
+.morgan-text h3 {
+margin: 0 0 8px 0;
+    color: #fff;
+    font-family: Poppins;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 30px;
+}
+.morgan-text p {
+
+color: rgba(255, 255, 255, 0.70);
+    font-family: Arial;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    margin-bottom: 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+
+.morgan-text {
+    text-align: left;
+    padding: 20px 0px 0px 15px;
+}
+
+
+section.Featured-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(
+-533deg, black, transparent);
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+
+.Featured {
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+
+.Featured-card-img img {
+    width: 300px;
+}
+
+.Featured-box-main {
+    display: flex;
+    gap: 15px;
+}
+
+.Featured-card {
+    width: 33%;
+}
+.Featured-box-main {
+    /* margin: auto; */
+    width: 100% !important;
+}
+
+.Featured-card-img img {
+    border-radius: 15px 15px 0px 0px;
+}
+
+.Featured-card-img img {
+    border-radius: 15px 15px 0px 0px;
+    width: 413px;
+}
+
+.Featured-card {
+    border: 2px solid #7777;
+    border-radius: 15px;
+}
+
+.Featured h3 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 54px;
+    color: #FFFFFF;
+    background: linear-gradient(89deg, #6A56FF 3.03%, #004EEA 40.36%, #11DDF2 61.88%, #FFD08D 89.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+
+.Featured-card-text h4 {
+    color: #0071EA;
+    font-family: "Poppins", Sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-style: normal;
+    text-decoration: none;
+    line-height: 20px;
+    text-align: left;
+    padding-left: 15px;
+}
+
+
+
+.Featured-card-text p {
+    color: #FFFFFF;
+    font-family: "Poppins", Sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 125%;
+    margin-top: 10px;
+    text-align: left;
+    padding-left: 15px;
+}
+
+.Featured-card-text a {
+    font-family: "Poppins", Sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0px 0px 0px 0px;
+    border-radius: 0px;
+    background-color: #00000000;
+    color: #0071EA;
+    margin-top: 31px;
+    text-align: left;
+    padding-left: 15px;
+    padding: 0px 283px 0px 0px;
+}
+.Featured-card {
+    background: #060A26;
+}
+
+
+button.ed {
+    font-family: "Poppins", Sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: none;
+    font-style: normal;
+    text-decoration: none;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+    /* background-color: transparent; */
+    background-image: linear-gradient(130deg, #0052E9 65%, #039FFF 98%);
+    transition-duration: 1s;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0061CC;
+    border-radius: 6px 6px 6px 6px;
+    padding: 16px 30px 16px 30px;
+}
+
+.s-s-button {
+    padding-bottom: 50px;
+    padding-top: 100px;
+}
+
+
+
+
+
+
+.nops-bar {
+    display: flex;
+    border: 1px solid #777;
+    border-radius: 20px;
+    background-image: url(Vector-1.webp);
+background-color: #060A26;
+padding-top: 15px;
+
+}
+
+.nops-bar-btn {
+    padding-top: 30px;
+}
+
+.nops-bar-box {
+    width: 70%;
+    text-align: left;
+    margin: 35px 0px 0px 50px;
+}
+
+.nops-bar-img {
+    width: 30%;
+}
+
+.nops-bar-box p {
+    text-align: start;
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #FFFFFF;
+}
+
+
+button.nops-su-btn {
+    font-family: "Poppins", Sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: none;
+    font-style: normal;
+    text-decoration: none;
+    fill: #FFFFFF;
+    color: #FFFFFF;
+    /* background-color: transparent; */
+    background-image: linear-gradient(130deg, #0052E9 65%, #039FFF 98%);
+    transition-duration: 1s;
+    border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    border-color: #0061CC;
+    border-radius: 6px 6px 6px 6px;
+    padding: 16px 30px 16px 30px;
+}
+
+.Recognized {
+    max-width: 1280px;
+    margin: auto;
+    text-align: center;
+}
+section.Recognized-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(-533deg, black, transparent);
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+
+
+.Recognized h3 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 54px;
+    color: #FFFFFF;
+    background: linear-gradient(89deg, #6A56FF 3.03%, #004EEA 40.36%, #11DDF2 61.88%, #FFD08D 89.63%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.Recognized p {
+    text-align: center;
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #FFFFFFB3;
+    width: 100%;
+    max-width: 100%;
+}
+
+.Recognized-img img {
+    height: 200px;
+}
+
+.Recognized-img {
+    padding-bottom: 40px;
+    padding-top: 50px;
+    display: flex;
+    margin-left: 80px;
+    gap: 80px;
+}
+
+
+section.footer-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(-533deg, #0b0f20, transparent);
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+
+.footer-logo {
+    /* max-width: 1280px; */
+    /* marg/in: auto; */
+}
+
+.footer {
+    display: flex;
+    gap: 80px;
+    padding: 60px 0px 0px 0px;
+}
+
+.Solutions h4 {
+font-family: "Poppins", Sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #ffffff;
+    padding-bottom: 15px;
+}
+.Solutions p {
+    font-family: "Arial", Sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 23px;
+        color: #999FAE;
+    fill: #FFFFFF;
+    padding-bottom: 5px;
+    padding-top: 5px;
+
+}
+
+.Solutions p:hover {
+
+    color: #FFFFFF;
+}
+
+
+.ft-text-l {
+    display: flex;
+    padding: 50px 0px 0px 0px;
+    gap: 50px;
+}
+
+
+.footer-main-div {
+    max-width: 1280px;
+    margin: auto;
+}
+
+
+.fotter-img-2 {
+    display: flex;
+    gap: 92px;
+    padding-left: 150px;
+    padding-bottom: 40px;
+    padding-top: 50px;
+}
+
+.fotter-img-2 img {
+    height: 150px;
+}
+
+.l-l-img img {
+    height: 20px;
+    padding: 0px 0px 0px 5px;
+}
+
+.copyright {
+    display: flex;
+    gap: 300px;
+}
+
+.right p {
+    font-family: "Arial", Sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #999FAE;
+}
+
+
+.terms p {
+ font-family: "Arial", Sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #999FAE;
+}
+.terms {
+    display: flex;
+    gap: 15px;
+}
+
+
+h2.lalalal::before {
+    content: '';
+    background-image: url(C:\Users\neera\OneDrive\Desktop\nops.io\linenew.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    width: 1237px;
+    height: 1px;
+    left: 4%;
+    background-color: #ffffff3b !important;
+    /* margin-bottom: 20px !important; */
+    margin-top: -32px;
+}
+
+
+.matt h2::before {
+    content: '';
+    background-image: url(C:\Users\neera\OneDrive\Desktop\nops.io\linenew.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    width: 1237px;
+    height: 1px;
+    left: 4%;
+    background-color: #ffffff3b !important;
+    /* margin-bottom: 20px !important; */
+    margin-top: -32px;
+}
+
+
+.footer-main-div::before {
+    content: '';
+    background-image: url(C:\Users\neera\OneDrive\Desktop\nops.io\linenew.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    width: 1237px;
+    height: 1px;
+    left: 4%;
+    background-color: #ffffff3b !important;
+    /* margin-bottom: 20px !important; */
+    margin-top: -32px;
+}
+
+
+.fotter-img-2::before {
+    content: '';
+    background-image: url(C:\Users\neera\OneDrive\Desktop\nops.io\linenew.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    width: 1237px;
+    height: 1px;
+    left: 4%;
+    background-color: #ffffff3b !important;
+    /* margin-bottom: 20px !important; */
+    margin-top: -32px;
+}
+
+
+/* .copyright::after {
+    content: '';
+    background-image: url(C:\Users\neera\OneDrive\Desktop\nops.io\linenew.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    left: ; */
+    /* background-color: #ffffff3b !important; */
+    /* margin-bottom: 20px !important; */
+    /* margin-top: -32px; */
+/* } */
+
+img.asdfg {
+    padding-right: 570px;
+    padding-bottom: 15px;
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .menu-li {
+    display: none;
+}
+.open{
+    display: block !important;
+}
+  .toggle{
+    display: block !important;
+}
+  .header {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .menu-li {
+    flex-direction: column;
+    gap: 15px;
+    margin-left: 0;
+    align-items: center;
+  }
+
+  .headt-btn {
+    padding-left: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .second-section {
+    padding: 40px 15px;
+  }
+
+  .second-section h1 {
+    font-size: 28px;
+    line-height: 36px;
+  }
+
+  .second-section p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .second-section-icons-main {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .icon-div-main {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  
+  .feedback {
+    padding-left: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+ 
+  .challange-boxes {
+    flex-direction: column;
+  }
+
+  .challange-box {
+    padding: 40px 20px;
+  }
+
+ 
+  .cloud-sec {
+    flex-direction: column;
+  }
+
+  .cloud-sec-img img {
+    width: 100%;
+  }
+
+ 
+  .fineops-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .fin-img,
+  .fiv-video {
+    width: 100% !important;
+  }
+
+  .fiv-video video, .fiv-video img {
+    width: 70% !important;
+}
+
+  img.asdfg {
+    padding-right: 0;
+  }
+
+ 
+  .matt-morgan {
+    flex-direction: column;
+    padding: 20px;
+    align-items: center;
+  }
+
+  .matt-text p {
+    font-size: 20px;
+    padding: 20px;
+  }
+
+  .Featured-box-main {
+    flex-direction: column;
+  }
+
+  .Featured-card {
+    width: 100%;
+  }
+
+  .Featured-card-img img {
+    width: 100%;
+  }
+
+ 
+  .nops-bar {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .nops-bar-box,
+  .nops-bar-img {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+  }
+
+ 
+  .Recognized-img {
+    flex-direction: column;
+    margin-left: 0;
+    gap: 20px;
+  }
+
+  
+  .footer {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .ft-text-l {
+    flex-direction: column;
+  }
+
+  .fotter-img-2 {
+    flex-direction: column;
+    padding-left: 0;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .copyright {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    align-items: center;
+  }
+
+.Featured-card {
+    width: 80%;
+}
+
+.Featured-box-main {
+    flex-direction: column;
+    padding-left: 40px;
+}
+
+.img-logo-cc {
+    display: block;
+}
+
+
+.challange-boxes {
+    flex-direction: column;
+    width: 300px;
+    padding-left: 46px;
+}
+
+.werty p {
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #FFFFFFB3;
+    text-align: center;
+}
+.werty h3 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 38px;
+    color: white;
+    text-align: center;
+}
+.dfghj {
+    padding-top: 30px;
+    display: block;
+}
+
+p.fin-text {
+    display: flex;
+    display: block;
+}
+img.asdfg {
+    padding-right: 0;
+    text-align: center;
+}
+.fin-img h3 {
+    font-family: "Poppins", Sans-serif;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 42px;
+    color: #FFFFFF;
+    /* text-align: left; */
+    text-align: center;
+}
+.fin-img p {
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #FFFFFFB3;
+    transition: color 0.3s;
+    /* text-align: left; */
+    padding-top: 15px;
+    text-align: center;
+}
+p.fin-text {
+    display: flex;
+    display: block;
+}
+.fin-img, .fiv-video {
+    width: 100% !important;
+    text-align: center;
+}
+
+section.footer-main {
+    width: 100%;
+    background-color: #01041a;
+    background-image: linear-gradient(-533deg, #0b0f20, transparent);
+    padding-bottom: 30px;
+    padding-top: 30px;
+    text-align: center;
+}
+
+.nops-bar-main {
+    width: 340px;
+    padding-left: 24px;
+}
+
+.matt {
+    width: 314px;
+}
+
+.fineops {
+    width: 310px;
+}
+h2.lalalal::before{
+    display: none !important;
+}
+
+::before {
+    display: none;
+}
+
+.nops-bar-box, .nops-bar-img {
+    width: 100%;
+    margin: 0;
+    text-align: center;
+    padding-top: 18px;
+}
+
+.nops-bar-box p {
+    text-align: start;
+    font-family: "Arial", Sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #FFFFFF;
+    text-align: center;
+}
+.Featured-box-main {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+}
+
+
+.toggle{
+    display: none;
+}
+
+
+
+
+
+
+
+
+</style>
+
+
+
+
+</head>
+<body>
+
+    <div class="hedear-top-main">
+                <div class="header-top">
+                    <p class="strip-main">
+                    <span class="strip">Upcoming Event</span>
+                    FinOps Visionary Series — Commitment Management-
+                    <a target="#">Request an Invite</a>
+                    </p>
+                </div>
+            </div>
+
+    
+    <div class="header-main">
+        <div class="header">
+            <div class="hed-logo">
+                <img src="nOps-Logo-dark-1.svg" alt="">
+            </div>
+                <div class="toggle">click</div>
+             <div class="menu-li">
+                         <a href="#">Solutions</a>
+                           <a href="#">Resources</a>
+                           <a href="#">Pricing</a>
+                           <a href="#">Company</a>
+                           <a class="hed-text-decore">Playground</a>
+               
+                  <div class="headt-btn">
+
+                    <div class="hed-login">
+                        <button class="login-btn">Sign in</button>
+                    </div>
+
+                    <div class="book">
+                    <button class="book">Book a Demo</button>
+                    </div>
+                  </div>
+                    
+             </div>
+
+
+
+
+
+        </div>
+    </div>
+
+
+
+    <section class="second-section-main">
+        <div class="second-section">
+
+            <h1>Automated Cost Optimization Platform</h1>
+            <p>Visibility and Commitment Management across cloud providers and services
+              </p>
+
+
+
+
+              <div class="second-section-icons-main">
+                <div class="icon-div-mainws">
+                <div class="second-section-icons">
+                    <img src="AWSRateOptimization.svg" alt="">
+                    <p>AWS Rate Optimization</p>
+                </div>
+                </div>
+                    <div class="icon-div-main">
+                  <div class="second-section-icons">
+                    <img src="Frame-1000002498.svg" alt="">
+                    <p>GCP Rate Optimization</p>
+                </div>
+                </div>
+                    <div class="icon-div-main">
+                  <div class="second-section-icons">
+                    <img src="Azure-Rate-Optimization.svg" alt="">
+                    <p>Azure Rate Optimization</p>
+                </div>
+                </div>
+                    <div class="icon-div-main">
+                  <div class="second-section-icons">
+                    <img src="Cost-Allocation.svg" alt="">
+                    <p>Cost Visibility and Allocation</p>
+                </div>
+                </div>
+              </div>
+
+
+              <div class="second-section-btn">
+                <div class="s-s-btn">
+                    <button class="eeddde">Free Saving Analysis</button>
+                </div>
+
+                <div class="feedback">
+                    <img src="image-813.webp" alt="">
+
+                    <div class="star-icon">
+                        <p>	&#11088;</p>
+                        <p>	&#11088;</p>
+                        <p>	&#11088;</p>
+                        <p>	&#11088;</p>
+                        <p>	&#11088;</p>
+                        <p>4.8 from 134 reviews</p>
+
+                    </div>
+                    
+
+
+
+                    
+                </div>
+
+                <p class="paragarafafa">nOps manages $3B in annual AWS spend for innovative brands, from startups to enterprises, saving them 50%+ autonomously.</p>
+
+                <div class="img-logo-cc">
+
+
+                    <img src="camlin-customer-nops.webp" alt="">
+                    <img src="cargochief-customer-nops.webp" alt="">
+                    <img src="FC2-customer-nops.webp" alt="">
+                    <img src="comment-sold-customer-nops.webp" alt="">
+                    <img src="ispottv-customer-nops-1.webp" alt="">
+                    <img src="mode2-customer-nops.webp" alt="">
+                </div>
+
+              </div>
+
+              
+
+        </div>
+    </section>
+
+
+    <section class="challange-main">
+        <div class="challange">
+
+            <h1>The Challenges of Cloud Cost Optimization</h1>
+
+            <div class="challange-boxes">
+
+                <div class="challange-box">
+                    <img src="icon 1111.png" alt="">
+                    <h2>Balance Savings with Flexibility</h2>
+                    <p>Companies want to increase cloud savings but avoid overcommitment risk</p>
+                </div>
+
+                  <div class="challange-box">
+                    <img src="icon-222.png" alt="">
+                    <h2>Significant Internal Investment</h2>
+                    <p>Achieving optimal cost efficiency requires substantial time and resources</p>
+                </div>
+
+               <div class="challange-box">
+                    <img src="icon-3333.png" alt="">
+                    <h2>Evolving Cloud Landscape</h2>
+                    <p>Cloud commitments change constantly, and staying ahead of updates can be hard</p>
+                </div>
+
+            </div>
+            <div class="chalng-text">
+                <h1>Optimize Your Cloud Spend</h1>
+            </div>
+
+
+            <div class="cloud-sec-main">
+                <div class="cloud-sec">
+                    <div class="cloud-sec-text">
+
+                       <div class="dfghj">
+                         <img src="dollerpng.png" alt="">
+                          <div class="werty">
+                            <h3>30% of Cloud Spend is Waste</h3>
+                            <p>Without proper controls it’s easy to over-provision cloud resources and pay for unused resources.</p>
+                          </div>
+                        </div>
+
+                          <div class="dfghj">
+                        <img src="gdgdgdg.png" alt="">
+                        <div class="werty">
+                            <h3>20% of Compute Runs On-Demand Pricing</h3>
+                            <p>On-Demand cloud compute is the most expensive and most commonly used type because teams don’t have the time or tools to use anything else.</p>
+                        </div>
+                        </div>
+
+                        
+
+                    </div>
+
+                    <div class="cloud-sec-img">
+                        <img src="cloud-spend.webp" alt="">
+                    </div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="fineops-main">
+
+        <div class="fineops">
+
+            <h2 class="lalalal">Why FinOps teams use nOps</h2>
+
+            <div class="fineops-card">
+                <div class="fin-img">
+                    <img class="asdfg" src="svg=az.png" alt="">
+                    <h3>Maximize Savings on Autopilot</h3>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Continuous adjustment of commitments to capture every possible discount </p>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Automated and no impact on infrastructure</p>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Zero manual effort required, freeing your engineering/FinOps team to focus on other strategic priorities</p>
+                </div>
+
+                  <div class="fiv-video" style="width: 200px;">
+                   
+               <video src="New folder/Commitment-management_06.mp4" type="video/mp4" loop controls muted autoplay ></video>
+
+                </div>
+
+            </div>
+
+
+             <div class="fineops-card">
+
+
+                 <div class="fiv-video" style="width: 200px;">
+                   
+                    <img src="Multi-cloud-Adaptive-Ladder-scaled.webp" alt="">
+               <!-- <video src="Multi-cloud-Adaptive-Ladder-scaled.webp" type="video/mp4" loop controls muted autoplay ></video> -->
+
+                </div>
+
+                <div class="fin-img">
+                    <img class="asdfg" src="svg=aaaa.png" alt="">
+                    <h3>Minimize Risk with Adaptive Laddering</h3>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Maximizes flexibility — match commitments to variable usage without sacrificing savings</p>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Continually analyzes your changing usage with proprietary ML to choose the right portfolio of discount instruments</p>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Adaptive laddering staggers commitments in continual, small increments to maximize flexibility and reduce lock-in</p>
+                </div>
+
+                
+
+            </div>
+
+
+             <div class="fineops-card">
+                <div class="fin-img">
+                    <img class="asdfg" src="svg=qw.png" alt="">
+                    <h3>Complete Cost Visibility & Allocation</h3>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Complete Cost Visibility & Allocation</p>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Cost visibility features included: automated budgeting, forecasting, anomaly detection</p>
+                    <p class="fin-text"><img src="yes -tic.png" alt="">Automated cost allocation for your cloud, SaaS & AI costs</p>
+                </div>
+
+                <div class="fiv-video" style="width: 200px;">
+                   
+               <video src="New folder/second-vvvv.mp4" type="video/mp4" loop controls muted autoplay ></video>
+
+                </div>
+
+
+                 
+ 
+            </div>
+
+
+           
+
+
+
+
+
+
+        </div>
+
+
+
+
+    </section>
+
+
+    <section class="matt-main">
+        <div class="matt">
+
+            <h2>Trusted by innovative brands,<br> from startups to enterprise.</h2>
+
+            <div class="matt-box">
+                <div class="matt-text">
+
+                    <p>”Partnering with nOps made it easy and seamless to optimize our AWS costs. The platform's automated cost optimization and commitment management reduced our AWS spend significantly, allowing us the time to focus on building and innovating. The flexibility nOps offers means we can stay agile and efficient without the risk of long-term commitments.”
+
+                    </p>
+
+                    <div class="matt-morgan">
+                        <img src="Matt-Morgan-CS.webp" alt="">
+                        <div class="morgan-text">
+                            <h3>Matt Morgan</h3>
+                            <p>Head of Engineering & Product, US, CommentSold</p>
+                        </div>
+                    </div>
+
+
+
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <section class="Featured-main">
+        <div class="Featured">
+
+            <h3>Featured Content</h3>
+
+            <div class="Featured-box-main">
+
+
+                <div class="Featured-card">
+                    <div class="Featured-card-img">
+                        <img src="AWS-4.webp" alt="">
+                    </div>
+                    <div class="Featured-card-text">
+                        <h4>Commitment Management</h4>
+                        <p>Azure Reservations: The Ultimate Guide</p>
+                        <a>Read more</a>
+                    
+                    </div>
+                </div>
+
+
+                <div class="Featured-card">
+                    <div class="Featured-card-img">
+                        <img src="New-Integration-Intro.webp" alt="">
+                    </div>
+                    <div class="Featured-card-text">
+                        <h4>Commitment Management</h4>
+                        <p>GCP Cost Optimization: Tools & Best Practices</p>
+                        <a>Read more</a>
+                    
+                    </div>
+                </div>
+
+                <div class="Featured-card">
+                    <div class="Featured-card-img">
+                        <img src="Result.webp" alt="">
+                    </div>
+                    <div class="Featured-card-text">
+                        <h4>Commitment Management</h4>
+                        <p>GCP Committed Use Discount vs Sustained Use Discount (GCP CUD vs SUD)</p>
+                        <a>Read more</a>
+                    
+                    </div>
+                </div>
+
+
+
+
+            </div>
+
+
+              <div class="s-s-button">
+                    <button class="ed">Free Saving Analysis</button>
+                </div>
+
+
+
+                <div class="nops-bar-main">
+                    <div class="nops-bar">
+                        <div class="nops-bar-box">
+                            <h3>Start now with nOps</h3>
+                            <p>Discover how much you could save by onboarding your cloud provider account with nOps.</p>
+                            <div class="nops-bar-btn">
+                                <button class="nops-su-btn">Free Saving Analysis</button>
+                            </div>
+                        </div>
+
+                        <div class="nops-bar-img">
+                            <img src="Frame-1000002493.webp" alt="">
+                        </div>
+                    </div>
+                </div>
+
+
+
+        </div>
+    </section>
+
+    <section class="Recognized-main">
+        <div class="Recognized">
+
+
+            <h3>A Recognized Leader in Cloud Management</h3>
+            <p>Advanced technology partner AWS, G2 4.8 rating, FinOps Foundation member and many more</p>
+
+            <div class="Recognized-img">
+                <img src="CloudCostManagement_Leader_Leader-2.svg" alt="">
+                <img src="CloudCostManagement_Leader_Mid.svg" alt="">
+                <img src="aws-img.svg" alt="">
+                <img src="finenOps.svg" alt="">
+                <img src="g2-badge-rating.svg" alt="">
+            </div>
+        </div>
+    </section>
+
+
+    <section class="footer-main">
+
+        <div class="footer-main-div">
+        <div class="footer-logo">
+            <img src="Logo-footer.svg" alt="">
+        </div>
+
+        <div class="footer">
+            <div class="Solutions">
+                <h4>Solutions</h4>
+                <p>Commitment Management for AWS</p>
+                <p>Commitment Management for Azure</p>
+                <p>Commitment Management for GCP</p>
+                <p>Cost Allocation</p>
+                <p>EKS Cost Optimization</p>
+                <p>Cloud Management</p>
+                <p>Spot</p>
+                <p>AWS MAP</p>
+                <p>Karpenter</p>
+                <p>FinOps AI Agent</p>
+            </div>
+
+              <div class="Solutions">
+                <h4>Platform</h4>
+                <p>Demo</p>
+                <p>Pricing</p>
+                <p>inform</p>
+                <p>Operate</p>
+                <p>optimize</p>
+            </div>
+
+              <div class="Solutions">
+                <h4>Resources</h4>
+                <p>Blog</p>
+                <p>Ebooks</p>
+                <p>Podcast</p>
+                <p>Events</p>
+                <p>Webinars</p>
+                <p>Enablement Sessions</p>
+                <p>Customer Stories</p>
+                <p>Free Cost Assessment</p>
+                <p>Glossary</p>
+                <p>Cloud Platform Comparison Tool</p>
+            </div>
+
+              <div class="Solutions">
+                <h4>Company</h4>
+                <p>Careers</p>
+                <p>About</p>
+                <p>Press</p>
+                <p>Contact</p>
+                
+            </div>
+
+              <div class="Solutions">
+                <h4>Commitment Management</h4>
+                <p>CFO's Guide to AWS Commitments</p>
+                <p>The Essential Guide to Savings Plans</p>
+                <p>Maximizing AWS Discounts</p>
+                <p>Ultimate Guide to Convertible RI (CRI)</p>
+                <p>Savings Plans vs Reserved Instances</p>
+                <p>Automating Commitment Management</p>
+            </div>
+        </div>
+
+        <div class="ft-text-l">
+
+             <div class="Solutions">
+                <h4>Commitment Management</h4>
+                <p>CFO's Guide to AWS Commitments</p>
+                <p>The Essential Guide to Savings Plans</p>
+                <p>Maximizing AWS Discounts</p>
+                <p>Ultimate Guide to Convertible RI (CRI)</p>
+                <p>Savings Plans vs Reserved Instances</p>
+                <p>Automating Commitment Management</p>
+            </div>
+
+             <div class="Solutions">
+                <h4>Commitment Management</h4>
+                <p>CFO's Guide to AWS Commitments</p>
+                <p>The Essential Guide to Savings Plans</p>
+                <p>Maximizing AWS Discounts</p>
+                <p>Ultimate Guide to Convertible RI (CRI)</p>
+                <p>Savings Plans vs Reserved Instances</p>
+                <p>Automating Commitment Management</p>
+            </div>
+
+             <div class="Solutions">
+                <h4>Commitment Management</h4>
+                <p>CFO's Guide to AWS Commitments</p>
+                <p>The Essential Guide to Savings Plans</p>
+                <p>Maximizing AWS Discounts</p>
+                <p>Ultimate Guide to Convertible RI (CRI)</p>
+                <p>Savings Plans vs Reserved Instances</p>
+                <p>Automating Commitment Management</p>
+            </div>
+      </div>
+
+
+       <div class="fotter-img-2">
+                <img src="aws-img.svg" alt="">
+                <img src="finenOps.svg" alt="">
+                <img src="SOC2.webp" alt="">
+                <img src="CloudCostManagement_Leader_Leader-2 (1).svg" alt="">
+                <img src="CloudCostManagement_Leader_Leader-2 (1).svg" alt="">
+            </div>
+
+
+
+
+            <div class="copyright">
+
+                <div class="right">
+                    <p>© nOps 2026. All Rights Reserved.</p>
+                </div>
+
+                <div class="terms">
+                    <p>Terms of Service</p>
+                    <p>Privacy Policy</p>
+                    <p>Cookie Policy</p>
+                    
+                </div>
+                <div class="l-l-img">
+                    <img src="linkedin-svgrepo-com.svg" alt="">
+                    <img src="youtube-168-svgrepo-com.svg" alt="">
+                    <img src="twitter-154-svgrepo-com.svg" alt="">
+                    <img src="facebook-svgrepo-com.svg" alt="">
+                    <img src="instagram-svgrepo-com.svg" alt="">
+                </div>
+            </div>
+
+      </div>
+
+
+    </section>
+
+
+</body>
+</html>
+
+
+
+ <script>
+        $(document).ready(function(){
+            // When the div with id "clicker-div" is clicked
+            $(".toggle").click(function(){
+                // Add the "highlight" class to the div with id "target-div"
+                $(".menu-li").toggleClass("open");
+            });
+        });
+    </script>
